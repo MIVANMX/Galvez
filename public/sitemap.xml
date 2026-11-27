@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.galvezlandscaping.com/</loc>
+    <lastmod>2026-06-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.galvezlandscaping.com/images/01.png</image:loc>
+      <image:title>Desert Xeriscape Garden by Galvez Landscaping Las Vegas</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.galvezlandscaping.com/images/02.png</image:loc>
+      <image:title>Luxury Desert Villa Backyard by Galvez Landscaping Las Vegas</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.galvezlandscaping.com/images/03.png</image:loc>
+      <image:title>Premium Putting Green Henderson by Galvez Landscaping</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.galvezlandscaping.com/images/04.png</image:loc>
+      <image:title>Smart Drip Irrigation System Las Vegas by Galvez Landscaping</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.galvezlandscaping.com/images/05.png</image:loc>
+      <image:title>Synthetic Turf Lawn Summerlin by Galvez Landscaping</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.galvezlandscaping.com/images/06.png</image:loc>
+      <image:title>Desert Rock Sculpting The Ridges Las Vegas by Galvez Landscaping</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.galvezlandscaping.com/images/07.png</image:loc>
+      <image:title>Palm Tree Sculpting Centennial Hills by Galvez Landscaping</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://www.galvezlandscaping.com/images/08.png</image:loc>
+      <image:title>Drip Zone Irrigation Audit Spanish Trail by Galvez Landscaping</image:title>
+    </image:image>
+  </url>
+</urlset>
